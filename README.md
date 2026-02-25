@@ -17,7 +17,7 @@ just a **explorer**
 
 | Domain | Tools & Technologies |
 | :--- | :--- |
-| **Backend** | `Node.js` `Python` `PostgreSQL`|
+| **Backend** | `Node.js` `PostgreSQL`|
 | **Frontend** | `React` `Next.js` `TailwindCSS` `TypeScript` |
 | **DevOps** | `Docker` `GitHub Actions` `Linux` |
 
