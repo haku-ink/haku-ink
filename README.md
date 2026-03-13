@@ -8,7 +8,7 @@ just an **explorer**🚀; Always learning, always building.
 
 | Domain | Tools & Technologies |
 | :--- | :--- |
-| **Backend** | `Nest.js` `PostgreSQL`|
+| **Backend** | `Nest.js` `MySQL`|
 | **Frontend** | `React` `Next.js` `TailwindCSS` `TypeScript` |
 | **DevOps** | `Docker` `GitHub Actions` `Linux` |
 
